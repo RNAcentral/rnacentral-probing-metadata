@@ -16,7 +16,7 @@ experiment:
   pH: null
   adapter_3p: AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC,AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
   adapter_5p: null
-  umi_pattern: null
+  umi_pattern: NNNNNNNN  # 5′ RNA linker ends in 8 random nt (Luo et al. 2021, Supplementary Data 6)
 
 publication:
   doi: 10.1038/s41467-021-23607-w
